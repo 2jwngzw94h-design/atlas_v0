@@ -1,0 +1,12 @@
+{
+  "name": "patrimoine-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.js",
+    "refresh": "node scripts/refresh-data.mjs",
+    "photos": "node scripts/cache-photos.mjs"
+  }
+}
